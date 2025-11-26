@@ -29,7 +29,7 @@ MANIFEST
 
 # Virtual environments
 .env
-.venv
+/.venv/
 env/
 venv/
 ENV/
@@ -89,3 +89,8 @@ logs/
 .DS_Store
 Thumbs.db
 *~
+*.pyc
+*.pyc
+.env
+.venv
+/.venv/
