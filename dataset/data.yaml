@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['Fruit Rot', 'Fruit borer', 'Healthy', 'Melon Thrips']
+
+roboflow:
+  workspace: bscs-sdztk
+  project: eggplant-fruit-disease-detection
+  version: 27
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/bscs-sdztk/eggplant-fruit-disease-detection/dataset/27
